@@ -129,11 +129,5 @@ python scripts/main.py
 
 ---
 
-## 👤 Author
-**Vijay Kumar Gupta**
 
----
-
-## 📜 License
-This project is for **educational purposes** and free to use.
 
